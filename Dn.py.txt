@@ -1,0 +1,9 @@
+          Practicalsubmission list
+
+*1 ) Difference between multiple IDE and platforms
+*2 ) Information of GIT and GITHUB
+*3 ) Practically solve the 50 C program from the pdf but in Python
+*4 ) Create LinkdIn ,GitHub , Geekforgeeks and Hackerrank profile
+*5 ) Create a star pattern program using your initials for your name
+6 )JVM JDE  Explore IDE (Vs Code)
+7) practically solve the 50 c program using classes and objects with funcations
